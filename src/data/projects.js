@@ -43,7 +43,6 @@ export const projects = [
       "Mane & More is an online hair extension store for women, built as a freelance project for a Canadian client, featuring premium products and a modern, responsive, user-friendly shopping experience.",
     image: mmImg,
     status: "in-progress",
-    liveUrl: "https://www.maneandmore.shop",
     skills: [
       "react",
       "css",
