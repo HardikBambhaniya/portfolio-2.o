@@ -16,7 +16,7 @@ export const projects = [
     id: 1,
     title: "Clip Captionly",
     description:
-      "Clip Captionly is an AI-powered SaaS that transforms short videos into engaging social media content by generating accurate stylish subtitles, SEO-friendly titles, descriptions, hashtags, and key takeaways using AI transcription and language models.",
+      "clipcaptionly is an ai powered tool which can helps you generates stylish captions in 60+ languages and it has 80+ custmisable captions templates. currently it has 75+ users which i grew by myeself without spending any money on ads. From Design to Distribtuion everything handled by me.",
     image: ccImg,
     video: ccVid,
     status: "live",

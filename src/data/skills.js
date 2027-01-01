@@ -23,6 +23,12 @@ import swiperjsSvg from "../assets/Svgs/swiperjsSvg.svg";
 import ollama from "../assets/Svgs/ollama.svg"
 import openai from "../assets/Svgs/openai.svg"
 import cloudinary from "../assets/Svgs/cloudinary.svg"
+import antigravity from "../assets/Svgs/antigravity.svg"
+import cloudflare from "../assets/Svgs/cloudflare.svg"
+import redis from "../assets/Svgs/redis.svg"
+import upstash from "../assets/Svgs/upstash.svg"
+import claude from "../assets/Svgs/claude-ai.svg"
+
 
 export const SKILLS = {
     react: {
@@ -123,6 +129,27 @@ export const SKILLS = {
     cloudinary: {
         label: "cloudinary",
         icon: cloudinary,
+    },
+        cloudflare: {
+        label: "cloudflare",
+        icon: cloudflare,
+    },
+        antigravity: {
+        label: "antigravity",
+        icon: antigravity,
+    },
+        claude: {
+        label: "claude",
+        icon: claude,
+    },
+    
+        redis: {
+        label: "redis",
+        icon: redis,
+    },
+        upstash: {
+        label: "upstash",
+        icon: upstash,
     }
     
     
